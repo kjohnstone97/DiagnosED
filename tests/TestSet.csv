@@ -1,0 +1,104 @@
+﻿ECDS_Group1,ECDS_Group2,SNOMED_UK_Preferred_Term,Synonym,General,Specific
+Cancer,Breast,Neoplasm of breast,Breast cancer,Breast lump,Ductal breast cancer
+Cancer,Cardiovascular,Neoplasm of heart AND/OR pericardium,Heart cancer,cardiac mass,atrial myxoma
+Cancer,Endocrine,Neoplasm of thyroid gland,Thyroid cancer,Thyroid nodule,Follicular cancer of the thyroid
+Cancer,FemaleReproductive,Neoplasm of ovary,Ovarian cancer,Gynaecological malignancy,Ovarian teratoma
+Cancer,Gastrointestinal,Neoplasm of large intestine,Bowel cancer,Intestinal mass,Rectal carcinoma
+Cancer,HaematologicalLymphatic,Non-Hodgkin's lymphoma (clinical),Non-Hodgekin lymphoma,Lymphoma,Large B cell lymphoma
+Cancer,HeadNeck,Neoplasm of face,Facial cancer,Lump on face,Squamous cell carcinoma of face
+Cancer,MaleReproductive,Neoplasm of testis,Testicular cancer,Testicular lump,seminoma
+Cancer,Metastatic,Metastatic malignant neoplasm,Metastatic cancer,Cancer,Lung cancer with metastases
+Cancer,Musculoskeletal,Neoplasm of bone,Bone cancer,Bone tumour,Ewing sarcoma
+Cancer,Neurological,Neoplasm of brain,Brain cancer,Cerebral mass,Oligodendroglioma
+Cancer,Respiratory,Neoplasm of larynx,Laryngeal cancer,Throat cancer,supraglottic carcinoma
+Cancer,Skin,Basal cell carcinoma of skin,BCC,skin cancer,basal cell carcinoma of face
+Cancer,Urinary,Neoplasm of kidney,Kidney cancer,renal mass,Clear cell renal cell carcinoma
+Cardiovascular,CardiacConduction,Atrial fibrillation,AF,arrhythmia,Atrial fibrillation with block
+Cardiovascular,CardiacIschaemic,Acute ST segment elevation myocardial infarction,STEMI,heart attack,Inferior ST elevation MI
+Cardiovascular,CardiacStructural,Heart valve disorder,Valvular disease,Murmur,Aortic stenosis
+Cardiovascular,CardiovascFunction,Heart failure,cardiac failure,Heart disease,CCF
+Cardiovascular,VascularFunction,Deep venous thrombosis,DVT,Blood clot,Deep vein thrombosis of popliteal vein
+Cardiovascular,VascularStructure,Dissection of aorta,Aortic dissection,Dissruption of blood vessel,Dissection of ascending aorta
+EnvSocialCompNAD,CareProcess,Patient walked out,Self discharged,No longer in department,Patient left prior to clinical assessment
+EnvSocialCompNAD,Complication of care,Adverse reaction to drug,Drug reaction,Adverse effect to ingested substance,Penicillin allergy
+EnvSocialCompNAD,Environmental,Cold injury,Fost bite,Cold related illness,frostbitten fingers
+EnvSocialCompNAD,Social,Nutritional disorder,Malnutrition,Inadequate oral intake,beri-beri
+FractureDislocation,Closed Fracture,Closed fracture of skull,Skull fracture,Head injury,Fractured temporal bone
+FractureDislocation,DislocationSubluxation,Traumatic dislocation of shoulder region,shoulder dislocation,shoulder injury, anterior glenohumeral dislocation
+FractureDislocation,Open Fracture,Open fracture of foot,Compound fracture of foot,Broken foot,Open metatarsal fracture
+Gastrointestinal,HepatobiliaryPancreas,Calculus of bile duct,Stone in bile duct,gallstones,Obstructing stone of biliary tree
+Gastrointestinal,Hernia,Incisional hernia,Hernia at surgical site,Hernia,Hernia following laparotomy
+Gastrointestinal,UpperStructure,Stricture of oesophagus,Oesophageal stricture,swallowing difficulty,Distal oesophageal obstruction
+Gastrointestinal,UpperFunction,Oesophagitis,Irritation of esophagus,reflux,Oesophagitis secondary to ingestion of bleach
+Gastrointestinal,LowerStructure,Haemorrhoids,Piles,PR bleed,external haemorroids
+Gastrointestinal,LowerFunction,Appendicitis,Inflamed appendix,Intra-abdominal infection,Appendicitis with perforation
+Head and Neck,ENT,Otitis media,Middle ear infection,ear infection,otitis media with effusion
+Head and Neck,EyeConjunctiva,Acute conjunctivitis caused by chemical,Chemical conjunctivitis,Chemical eye injury,Conjunctivitis secondary to bleach in eye
+Head and Neck,EyeCornea,Corneal foreign body,Foreign body on cornea,object in eye,metal partical in eye
+Head and Neck,EyeGeneral,Thyroid eye disease,Grave's eye disease,Exophthalmos,bilateral thyroid eye disease
+Head and Neck,EyeGlaucoma,Acute angle-closure glaucoma,Acute closed angle glaucoma,Painful eye,AACG with vision loss
+Head and Neck,EyeLidsOrbit,Blepharitis,Inflamed eye lid,eye infection,anterior blepharitis
+Head and Neck,EyeNeuroOpthalmology,Optic neuritis,Enflamed optic nerve,eye pain,suspected papillitis
+Head and Neck,EyeRetinaVitreus,Retinal detachment,Detached retina,Eye trauma,Detatchment of retinal secondary to facial trauma
+Head and Neck,EyeUvea,Posterior uveitis,Retinitis,uveitis,infectious posterior uveitis
+Head and Neck,Maxillofacial,Dental caries,Tooth decay,dental problem,Caries of lower teeth
+Infectious Disease,GUGI,Pyelonephritis,UTI affecting kidney,urinary tract infection,Pyelonephritis with catheter
+Infectious Disease,NotifiableDisease,Haemolytic uraemic syndrome,HUS,Acute kidney injury,diarrhoea associated HUS
+Infectious Disease,Respiratory,Pneumonia,Lung consolidation,Chest infection,Pneumococcal pneumonia
+Infectious Disease,Skin,Cellulitis,Skin infection,Rash of leg,Cellulitis secondary to open wound of leg
+Infectious Disease,SystemicCNS,Meningococcal infectious disease,Meningococcal meningitis,meningitis,Meningococcal septicaemia
+Infectious Disease,TropicalDisease,Lymphatic filariasis,Elephantitis,Leg swelling,Unilateral oedema due to filariasis
+Medical Specialties,Allergy,Anaphylaxis,Life threatening allergic reaction,allergy,Anaphylactic reaction to medication
+Medical Specialties,Endocrine,Hyperosmolar non-ketotic state due to diabetes mellitus,HONK,hyperglycaemia,HHS in poorly controlled type 2 diabetes
+Medical Specialties,HaematologyAcute,Anaemia,Low Hb,Abnormal FBC,Suspected haemolytic anaemia
+Medical Specialties,HaematologyChronic,Immune thrombocytopenia,ITP,low platelets,Acquired ITP
+Medical Specialties,Metabolic,Hyperkalaemia,High potassium,derranged electrolytes,Hyperkalaemia due to AKI
+Medical Specialties,NeuroAutonomic,Acquired Horner syndrome,Horner's syndrome,autonomic dysregulation,Dysruption of sympathetic nervous system
+Medical Specialties,NeuroCentral,Delirium,Acute confusional state,muddled,Delirium secondary to infection
+Medical Specialties,NeuroPeripheral,Carpal tunnel syndrome,Median nerve compression,peripheral nerve palsy,Bilateral carpal tunnel syndrome
+Medical Specialties,NeuroSeizure,Epilepsy,Epileptic seizure,seizures,mutlifocal epilepsy
+Medical Specialties,NeuroVascular,Cerebral haemorrhage,Brain bleed,stroke,bleeding from middle cerebral artery
+Medical Specialties,NeurologyCN,Disorder of optic nerve,Optic nerve palsy,visual disturbance,optic nerve compression due to retrobulbar haemorrhage
+Medical Specialties,RespiratoryFunction,Breathing-related sleep disorder,Abnormal breathing during sleep,breathing difficulties,OSA
+Medical Specialties,RespiratoryLower,Asthma,asthma exacerbation,wheeze,life-threatening asthma
+Medical Specialties,RespiratoryPleural,Pleural effusion,lung effusion,respiratory problem,parapneumonic effusion
+Medical Specialties,SkinSoftTissues,Contact dermatitis,Contact reaction,Hand Rash,reaction to nickel jewellery
+Musculoskeletal,ConnectiveTissue,Tendinitis,enflamed tendon,joint pain,tennis elbow
+Musculoskeletal,Joint,Osteoarthritis,OA,degenerative joint disease,osteoarthritic knee
+Musculoskeletal,Muscle,Disorder of rotator cuff,Rotator cuff injury,shoulder pain,grade 3 rotator cuff tear
+Musculoskeletal,Orthopaedics,Osteomyelitis,Bone infection,Wound infection,Post-operative osteomyelitis
+Musculoskeletal,Spine,Sciatica,Sciatic nerve compression,back pain,Bilateral sciatica
+Musculoskeletal,Systemic,Systemic lupus erythematosus,SLE,systemic inflammatory disorder,lupus nephritis
+ObGyn,Gynaecology,Female pelvic inflammatory disease,PID,STI,PID caused by chlamydia
+ObGyn,GynaecologyEarlyPregnancy,Eclampsia,Eclamptic seizure,Seizures in pregnancy,Generalised seizure due to eclampsia
+ObGyn,Obstetrics,Antepartum haemorrhage,antepartum bleed,bleeding in pregnancy,APH due to placenta praevia
+Paediatric,Congenital,Congenital heart disease,congenital heart defect,structural heart abnormality,Tetralogy of Fallot
+Paediatric,Genetic,Genetic disease,Genetic abnormality,Syndrome,inherited metabolic disorder
+Paediatric,Neonatal,Feeding problems in newborn,Neonatal feeding issues,feeding difficulties,Overfed neonate
+Paediatric,Paediatric,Viral wheeze,Virus induced wheeze,wheeze,Wheeze secondary to influenza infection
+Paediatric,PaediatricOrthoSurg,Slipped upper femoral epiphysis,SUFE,Limping child,Left hip SUFE
+Psych / tox / D+A,DrugAlcohol,Illicit drug use,recreational drug overdose,drugs,Cocaine use
+Psych / tox / D+A,MentalHealth,Anxiety disorder,anxiety,mental health issues,health related anxiety
+Psych / tox / D+A,Toxicology,Overdose of antidepressant drug,Antidepressant OD,overdose of prescribed medication,SSRI OD
+Soft tissue inj / wound,Abrasion,Abrasion of skin of wrist,Grazed wrist,wrist injury,superficial wound of left wrist
+Soft tissue inj / wound,BruiseContusion,Contusion of toe,Bruised toe,toe trauma,contusion of hallux
+Soft tissue inj / wound,Burn,Burn of eye region,Eye burns,facial burns,burned eye lid
+Soft tissue inj / wound,CrushInjury,Crushing injury of chest,Crushed chest,Chest trauma,rib fractures secondary to crush
+Soft tissue inj / wound,DeglovingInjury,Degloving injury of hand,Degloved hand,hand injury,Degloved dorsum of hand
+Soft tissue inj / wound,Haematoma,"Subungual haematoma, hand",Blood under finger nail,finger injury,index finger injury with subungal haematoma
+Soft tissue inj / wound,MuscleInjury,Injury of muscle of lower leg,calf injury,lower limb trauma,injury of gastrocnemius
+Soft tissue inj / wound,SprainLigamentInjury,Neck sprain,Whiplash,Soft tissue neck injury,Sprain of trapezius muscle
+Soft tissue inj / wound,TendonInjury,Rupture of tendon of biceps,Biceps tendon rupture,Tendon rupture,Steroid associated biceps tendon rupture
+Soft tissue inj / wound,WoundLacIncisedBite,Open wound of lip,Cut lip,Facial wound,incised wound of lower lip
+Trauma / FB,AbdominalInjury,Injury of spleen,Splenic injury,abdominal trauma,Grade III splenic laceration
+Trauma / FB,AmputationPartialAmputation,Traumatic amputation of finger,Amputated finger,Finger trauma,Index finger amputation
+Trauma / FB,ComplicationOfInjury,Peripheral nerve injury,peripheral nerve palsy,nerve injury,median nerve palsy
+Trauma / FB,DentalInjury,Complete avulsion of tooth,avulsed tooth,Dental trauma,avulsion of upper canine
+Trauma / FB,ForeignBody,Foreign body in ear,object in ear,foreign body,lego in ear
+Trauma / FB,HeadInjury,Traumatic brain injury with brief loss of consciousness,Head injury with LoC,Head injury,TBI with TLOC
+Trauma / FB,Neck injury,Injury of larynx,laryngeal injury,neck trauma,stridor secondary to laryngeal trauma
+Trauma / FB,ThoracicInjury,Flail chest,Flail segment,chest injury,mutliple rib fractures with flail segment
+Urinary tract,Renal,Chronic renal failure,CKD,Renal impairment,diabetic nephropathy
+Urinary tract,Urology,Blood in urine,haematuria,abnormal urine,haematuria secondary to urological trauma
+Urinary tract,UrologyPenis,Priapism,"persistent, painful erection",penis issue,priapism secondary to viagra use
+Urinary tract,UrologyTestes,Orchitis and epididymitis,epididymoorchitis,testicular pain,UTI with orchitis

@@ -1,4 +1,4 @@
-import ecds_V1
+import ecds_match_finder
 from shiny import App, ui, render, reactive
 from datetime import datetime
 
@@ -17,19 +17,17 @@ app_ui = ui.page_fluid(
     )
 )
 
-t = datetime.now().isoformat()
 
 def server(input, output, session):
+    # Track timestamps to control when feedback is allowed and prevent multiple responses per search
+    search_ts = reactive.Value(None)
+    feedback_ts = reactive.Value(None)
     @render.ui
     @reactive.event(input.go_button)
     def result():
-        diagnosis_list = []
         impression = input.input_text()
-        diagnoses = ecds_V1.top_matches(impression, n=10)
-        for d in diagnoses:
-            diagnosis_list.append("%s %s %s match" % (d[0], int(d[1] * 100), "%"))
+        diagnosis_list = ecds_match_finder.top_matches(impression, n=10)
         html = "<pre>" + "\n".join(diagnosis_list) + "</pre>"
-        t = datetime.now().isoformat()
         return ui.HTML(html)
 
 app = App(app_ui, server)
